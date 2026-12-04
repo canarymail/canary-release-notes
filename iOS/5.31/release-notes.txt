@@ -1,0 +1,7 @@
+This update brings fixes and improvements for a smoother experience.
+
+New: ✨ iPhone Duo Improvements - General improvements to the Canary experience on iPhone Duo.
+Fixed: 💥 Crash Fixes - Resolved multiple crashes for a more stable and reliable experience.
+Fixed: 📲 iPhone Duo - Resolved issues affecting the experience on iPhone Duo.
+
+Thanks for flying with Canary - small updates, big difference.
