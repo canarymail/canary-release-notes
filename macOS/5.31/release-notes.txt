@@ -1,0 +1,5 @@
+This update brings stability improvements.
+
+Fixed: 💥 Crash Fixes - Resolved multiple crashes for a more stable and reliable experience.
+
+Thanks for flying with Canary - small updates, big difference.
