@@ -1,0 +1,5 @@
+A few improvements to keep Canary running smoothly.
+
+New: 🔐 PGP – Improved PGP support for a smoother, more reliable encrypted email experience.
+
+Thanks for using Canary — more improvements are on the way!
