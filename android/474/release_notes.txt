@@ -1,0 +1,6 @@
+A few improvements and fixes to keep Canary running smoothly.
+
+New: ✍️ Alias Sender Names – Each alias can now send with its own name, and you can add a new alias right from the + button.
+Fixed: 📤 Sent Emails – Fixed sent replies sometimes disappearing from a conversation after it was deleted from another folder or after a draft finished saving.
+
+Thanks for using Canary — more improvements are on the way!
