@@ -1,0 +1,14 @@
+A few more bugs squashed, a few more improvements made — all to help you stay focused and in control.
+
+New: 🏷️ Alias Sender Names – Each alias can now send with its own sender name.
+Fixed: 🗑️ Empty Trash – The Empty Trash button is back on Windows.
+Fixed: 🌐 Attachment Filenames – Outgoing attachments with Russian characters in the filename are now received correctly instead of as question marks.
+Fixed: ⏰ Send Later – Scheduled emails are now sent at the date and time you choose instead of being sent immediately.
+Fixed: 📅 Calendar Icon – The Calendar icon now opens the Calendar view instead of the Copilot panel.
+Fixed: 🤖 Copilot – Resolved the “No information available” error when selecting a thread, and the Copilot toggle now works correctly on Windows.
+Fixed: ✉️ Mailto Links – Subsequent mailto links now open the compose window correctly after restarting the app.
+Fixed: 🗂️ Archive Threads – Received and sent emails now both appear in email threads in the Archive / All Mail folder for Gmail, Microsoft 365 and iCloud accounts.
+Fixed: 📌 Email Pinning – Pinning or unpinning emails on iOS, Android or macOS now reflects on Windows without needing to exit and reopen the app.
+Fixed: 🔔 Toast Notification Archiving – Archiving from a toast notification no longer shows the “Cannot move email” error.
+
+We appreciate your support as we continue improving Canary for you.
