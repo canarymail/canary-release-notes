@@ -1,0 +1,5 @@
+A few improvements to keep Canary running smoothly.
+
+New: 🌏 Traditional Chinese – Canary now shows Traditional Chinese correctly. Before, some phones showed English or Simplified Chinese instead.
+
+Thanks for using Canary — more improvements are on the way!
