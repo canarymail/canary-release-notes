@@ -1,0 +1,8 @@
+This update brings stronger PGP encryption, fresher sender logos and a calendar fix.
+
+New: 🔐 Post-Quantum PGP – Added support for a new post-quantum algorithm in PGP. Generate keys with it, then encrypt, decrypt, sign and verify messages.
+Fixed: 🖼️ Company Logos – Improved how Canary fetches company logos, so avatars now show a company’s current logo instead of an old one.
+Fixed: 📅 All-Day Events – Resolved an issue where creating an “All Day” calendar event failed.
+Fixed: 💥 Crash Fixes – Resolved multiple crashes for a more stable and reliable experience.
+
+Thanks for flying with Canary - small updates, big difference.
